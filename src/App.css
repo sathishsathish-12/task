@@ -1,0 +1,146 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.page {
+  min-height: 100vh;
+  background: linear-gradient(#f4fbff, #f0fdf9);
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* Logo */
+.logo {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 20px;
+  background: linear-gradient(135deg, #3b82f6, #10b981);
+  color: white;
+  border-radius: 16px;
+  font-size: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Headings */
+.title {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  max-width: 600px;
+  margin: 0 auto;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* Cards */
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 50px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  width: 320px;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  text-align: left;
+}
+
+/* Icon */
+.icon {
+  width: 45px;
+  height: 45px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+.blue {
+  background: #e0edff;
+}
+
+.green {
+  background: #dcfce7;
+}
+
+/* Text colors */
+.blue-text {
+  color: #2563eb;
+}
+
+.green-text {
+  color: #16a34a;
+}
+
+.card p {
+  font-size: 14px;
+  color: #6b7280;
+  margin: 10px 0 15px;
+}
+
+/* List */
+.card ul {
+  padding-left: 18px;
+  margin-bottom: 20px;
+}
+
+.card li {
+  font-size: 14px;
+  margin-bottom: 8px;
+  color: #374151;
+}
+
+.green-list li::marker {
+  color: #22c55e;
+}
+
+/* Buttons */
+.btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.blue-btn {
+  background: #2563eb;
+}
+
+.green-btn {
+  background: #16a34a;
+}
+
+/* Footer */
+.footer {
+  margin-top: 40px;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+body{ 
+margin: 0;
+    /* display: flex;
+    place-items: center;
+    min-width: 320px;
+    min-height: 100vh; */
+}
+/* .main{
+  display: flex;
+} */

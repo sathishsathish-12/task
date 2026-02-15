@@ -1,0 +1,153 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  background: #f4fbff;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 15px 20px;
+  border-radius: 10px;
+}
+
+.logo {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.circle {
+  width: 40px;
+  height: 40px;
+  background: #2563eb;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.switch-btn {
+  padding: 8px 14px;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+/* DASHBOARD */
+.dashboard {
+  margin-top: 20px;
+  padding: 25px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #22c55e, #3b82f6);
+  color: white;
+}
+
+.sub {
+  margin-top: 5px;
+  opacity: 0.9;
+}
+
+.stats {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.stat {
+  background: rgba(255,255,255,0.2);
+  padding: 15px;
+  border-radius: 12px;
+  flex: 1;
+}
+
+/* CONTENT */
+.content {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+/* CARD */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  flex: 1;
+}
+
+.full {
+  margin-top: 20px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.bold {
+  font-weight: bold;
+}
+
+.time {
+  color: gray;
+}
+
+.badge {
+  background: #ef4444;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+/* ACTIONS */
+.action {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* PROGRESS */
+.progress {
+  height: 10px;
+  background: #e5e7eb;
+  border-radius: 20px;
+  margin-top: 15px;
+}
+
+.bar {
+  width: 85%;
+  height: 100%;
+  background: #111827;
+  border-radius: 20px;
+}
+
+.progress-info {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.green { color: #16a34a; }
+.red { color: #dc2626; }
+.blue { color: #2563eb; }
